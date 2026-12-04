@@ -22,6 +22,6 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 
-# Personal files you may not want to publish
-# (remove the "#" at the start of a line to keep that file out of GitHub)
-# Report.pdf
+# Word source files of the reports: only the PDF versions (Report.pdf) are published
+*.docx
+~$*
